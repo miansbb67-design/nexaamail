@@ -1,0 +1,3 @@
+<?php
+
+// NexaaMail front controller

@@ -1,0 +1,3 @@
+# NexaaMail
+
+NexaaMail project structure.

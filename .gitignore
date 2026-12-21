@@ -1,0 +1,12 @@
+/vendor/
+/.env
+/storage/attachments/*
+/storage/imports/*
+/storage/exports/*
+/storage/backups/*
+/storage/cache/*
+/storage/logs/*
+!/storage/**/.gitkeep
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,3 @@
+<?php
+
+// Check user subscriptions

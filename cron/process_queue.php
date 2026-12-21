@@ -1,0 +1,3 @@
+<?php
+
+// Process email queue
